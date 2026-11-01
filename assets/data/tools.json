@@ -32,6 +32,16 @@
     "link": "tools/mermaid-preview/"
   },
   {
+    "title": "Let's Google It",
+    "icon": "assets/icons/example-external.svg",
+    "description": "遇到有人問很基礎的問題時，可用此網站教她如何使用 Google 搜尋。",
+    "tags": [
+      "Google",
+      "搜尋"
+    ],
+    "link": "https://letsgoogleit.com/"
+  },
+  {
     "title": "Xthy QRCode 產生器",
     "icon": "assets/icons/qrcode-tool.svg",
     "description": "產生包含 LOGO 的 QRcode 工具。",
