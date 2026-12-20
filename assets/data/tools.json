@@ -32,6 +32,16 @@
     "link": "tools/mermaid-preview/"
   },
   {
+    "title": "ER 圖速寫",
+    "icon": "assets/icons/er-sketch.svg",
+    "description": "用文字描述資料表即時畫出 ER 圖，可拖曳排列，並匯出 PostgreSQL、MySQL、SQL Server、SQLite 建表 SQL 或圖片。",
+    "tags": [
+      "開發",
+      "SQL"
+    ],
+    "link": "tools/er-sketch/"
+  },
+  {
     "title": "Let's Google It",
     "icon": "assets/icons/example-external.svg",
     "description": "遇到有人問很基礎的問題時，可用此網站教她如何使用 Google 搜尋。",
