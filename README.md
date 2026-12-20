@@ -272,6 +272,7 @@ git commit -m "docs: update project README"
 - `tools/a4-merge-print-tool/`：A4 合併列印工具
 - `tools/mermaid-preview/`：Mermaid 即時預覽
 - `tools/NanoBanana_remove_watermark/`：移除 Gemini NanoBanana 浮水印
+- `tools/er-sketch/`：ER 圖速寫（文字畫 ER 圖、匯出建表 SQL）
 
 ## 最小維護準則
 
