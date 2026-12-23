@@ -48,6 +48,14 @@ CustomerID PK integer IDENTITY # 客戶編號
 | SQL Server | `sp_addextendedproperty`（`MS_Description`，schema 固定為 `dbo`） |
 | SQLite | 建表語句內的 `--`（SQLite 沒有註解功能） |
 
+左側編輯區是本工具自己的語法，不論選哪種資料庫，註解都用 `#`；匯出 SQL 時才轉成上表的寫法。
+
+匯出 SQL 時也會處理這些差異：
+
+- 預設值：`now()`、`true`／`false`、UUID 函式會換成各資料庫的寫法；沒加引號的文字和日期視為字串
+- MySQL 的 `text` 和 SQL Server 的 `nvarchar(max)` 不能當主鍵、外鍵、唯一值或索引，會改用 `varchar(255)`／`nvarchar(255)`
+- MySQL 的 `text`、`json`、`blob` 預設值與函式預設值需要 8.0.13 以上
+
 ## 注意事項
 
 - 字型從 Google Fonts 載入；離線時改用系統字型，功能不受影響。
